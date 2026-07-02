@@ -1,0 +1,62 @@
+数据一致性检查报告
+==================
+
+检查文件: db/exports\全部学员_20260625_124109.xlsx
+学员总数: 9
+不匹配数: 9
+
+详细对照:
+学员: 唐文海
+  后台 initial_weight: 98.0, tice_weight: 170.0
+  Excel initial_weight(D3): 98, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 90.2
+  [MISMATCH] 体测体重不匹配: 后台=170.0, Excel=90.2, 差值=79.8
+
+学员: 孙八
+  后台 initial_weight: 190.0, tice_weight: 176.0
+  Excel initial_weight(D3): 190, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 174.8
+  [MISMATCH] 体测体重不匹配: 后台=176.0, Excel=174.8, 差值=1.2
+
+学员: 张三
+  后台 initial_weight: 160.0, tice_weight: 155.0
+  Excel initial_weight(D3): 160, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 147.2
+  [MISMATCH] 体测体重不匹配: 后台=155.0, Excel=147.2, 差值=7.8
+
+学员: 李四
+  后台 initial_weight: 180.0, tice_weight: 170.0
+  Excel initial_weight(D3): 180, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 165.6
+  [MISMATCH] 体测体重不匹配: 后台=170.0, Excel=165.6, 差值=4.4
+
+学员: 王五
+  后台 initial_weight: 150.0, tice_weight: 142.0
+  Excel initial_weight(D3): 150, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 138.0
+  [MISMATCH] 体测体重不匹配: 后台=142.0, Excel=138.0, 差值=4.0
+
+学员: 赵六
+  后台 initial_weight: 144.0, tice_weight: 139.0
+  Excel initial_weight(D3): 144, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 132.5
+  [MISMATCH] 体测体重不匹配: 后台=139.0, Excel=132.5, 差值=6.5
+
+学员: 郑十一
+  后台 initial_weight: 145.0, tice_weight: 140.0
+  Excel initial_weight(D3): 145, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 133.4
+  [MISMATCH] 体测体重不匹配: 后台=140.0, Excel=133.4, 差值=6.6
+
+学员: 钱七
+  后台 initial_weight: 140.0, tice_weight: 136.0
+  Excel initial_weight(D3): 140, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 128.8
+  [MISMATCH] 体测体重不匹配: 后台=136.0, Excel=128.8, 差值=7.2
+
+学员: 陈十二
+  后台 initial_weight: 155.0, tice_weight: 150.0
+  Excel initial_weight(D3): 155, 体测体重公式(I3): =D3-E3
+  Excel计算体测体重: 142.6
+  [MISMATCH] 体测体重不匹配: 后台=150.0, Excel=142.6, 差值=7.4
+
